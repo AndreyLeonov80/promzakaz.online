@@ -1,0 +1,121 @@
+schema_version: '1.0'
+description: 'Единая схема YAML-документов исследования. Все файлы набора используют общий блок meta и идентификаторы INV-xxx / S-xx. Типы: str, int, date (YYYY-MM-DD), list, map. Поле, помеченное required, обязательно.'
+conventions:
+  dates: ISO 8601, YYYY-MM-DD
+  missing_value: строка 'не найдено в открытых источниках ...' либо null; значения не выдумываются
+  ids:
+    investor: INV-NNN (сквозной, неизменный)
+    source: SNN (реестр в 13_sources.yaml)
+    channel: CH-NN
+  classification_levels:
+  - Подтверждённый интерес
+  - Высокая вероятность соответствия
+  - Потенциальное соответствие
+  - Низкая вероятность
+  priority_bands:
+    A: 80–100
+    B: 65–79
+    C: 45–64
+    D: <45
+common_meta:
+  required:
+  - document
+  - version
+  - prepared_on
+  - geography
+  - language
+  fields:
+    document: str
+    version: str
+    prepared_on: date
+    geography: list[str]
+    language: str
+investor_record:
+  required:
+  - id
+  - name
+  - type
+  - region
+  - invests
+  - scoring
+  - priority
+  - sources
+  - checked_on
+  fields:
+    id: str INV-NNN
+    name: str
+    type: enum[corporate, financial, private, ecommerce, retail, other]
+    subtype: str
+    decision_maker: str | not-found marker
+    related_entities: list[str]
+    region: str
+    site: str|null
+    public_contacts: map{phone,email,form,professional_profile} — только публично опубликованные деловые контакты
+    invests: str — что инвестор делает по подтверждённым данным
+    confirmed_projects: list[str]
+    format_classification: map[format_key -> level]  (ключи см. format_keys)
+    scoring: 'map{criteria: map[criterion -> int], total: int}'
+    priority: enum[A,B,C,D]
+    role_for_project: str
+    preferred_first_offer: str
+    why_may_be_interested: str
+    possible_refusal_reasons: str
+    segments: list[enum]
+    to_verify: list[str]
+    sources: list[source_id]
+    checked_on: date
+    evidence_levels: map{confirmed_facts, conclusions, hypotheses}
+  format_keys:
+  - land
+  - ready_industrial
+  - build_park
+  - industrial_box
+  - production_premises
+  - reconstruction_financing
+  - operating_production
+  - new_production
+  - jv
+  - project_company_stake
+  - project_finance
+  - equipment_finance
+  - production_marketplaces
+  - rental_business
+  - strategic_partnership
+  segment_keys:
+  - land
+  - industrial_re
+  - industrial_box
+  - production_enterprises
+  - retail
+  - ecommerce
+  - jv
+  - krasnodar
+  - moscow_region
+  - other_regions
+scoring_model:
+  criteria_weights:
+    format_fit: 25
+    proven_experience: 20
+    financial_capacity: 15
+    geo_fit: 10
+    strategic_benefit: 10
+    decision_maker_access: 10
+    activity_recency: 5
+    source_quality: 5
+  sum: 100
+files:
+  01_titul.yaml: meta + название, цель, методология
+  02_summary.yaml: управленческое резюме
+  03_market_map.yaml: 'карта инвестиционного рынка: категории, мотивы, форматы'
+  04_investors_base.yaml: 'основная база: список investor_record (краткий) + rankings'
+  05_key_cards.yaml: развёрнутые карточки приоритетных
+  06_private_investors.yaml: частные инвесторы (раздел и правила включения)
+  07_corporate_investors.yaml: корпоративные по подтипам
+  08_regions.yaml: разбивка по регионам
+  09_formats.yaml: кому какой формат предлагать
+  10_outreach.yaml: холодные сообщения
+  11_first_wave.yaml: список первой волны
+  12_strategy.yaml: стратегия привлечения капитала
+  13_sources.yaml: реестр источников, методика скоринга, ограничения
+  14_channels.yaml: каналы доступа (ассоциации, региональные институты, посредники) — не инвесторы
+  15_contacts_tracker.yaml: рабочий трекер контактов для ручного ведения

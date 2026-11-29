@@ -1,0 +1,104 @@
+meta:
+  document: Карта инвестиционного рынка
+  version: '1.0'
+  prepared_on: '2026-10-21'
+  geography:
+  - Краснодарский край
+  - Московская область
+  - Российская Федерация
+  language: ru
+categories:
+- key: industrial_developers
+  name: Индустриальные девелоперы и УК парков
+  examples:
+  - PNK group
+  - Parametr
+  - Industrial City
+  - NK group
+  - РДС
+  - Upside Development
+  motives:
+  - рост портфеля
+  - продажа блоков МСП
+  - доход от аренды
+  suitable_formats:
+  - build_park
+  - industrial_box
+  - jv
+  - ready_industrial
+  note: Часто конкуренты; как партнёры — по земле, подряду, продаже блоков.
+- key: financial_investors
+  name: Финансовые инвесторы и фонды
+  examples:
+  - ACCENT CAPITAL
+  - Совкомбанк (с оговорками)
+  - ЗПИФ PNK-Рентал (инструмент PNK)
+  motives:
+  - арендный поток
+  - диверсификация в реальные активы
+  suitable_formats:
+  - ready_industrial
+  - rental_business
+  - project_finance
+  note: Банк — возможно кредитор; ЗПИФ — вложение частных инвесторов в готовые здания.
+- key: retail_chains
+  name: Retail и торговые сети
+  examples:
+  - Магнит
+  motives:
+  - собственная продукция (private label)
+  - вертикальная интеграция
+  - контроль цепочки поставок
+  suitable_formats:
+  - new_production
+  - jv
+  - strategic_partnership
+  note: Лучше предлагать производство, а не «долю в парке».
+- key: ecommerce
+  name: E-commerce и маркетплейсы
+  examples:
+  - Wildberries/RWB
+  - Ozon
+  motives:
+  - локализация производства селлеров
+  - логистика рядом с сбытом
+  suitable_formats:
+  - production_marketplaces
+  - strategic_partnership
+  note: Маркетплейсы — скорее канал сбыта; инвесторы — крупные селлеры (не найдены в этом проходе).
+- key: production_entrepreneurs
+  name: Производственные предприниматели
+  examples:
+  - Прошянский коньячный завод (покупка помещений)
+  motives:
+  - расширение мощностей
+  - готовые блоки
+  suitable_formats:
+  - production_premises
+  - operating_production
+  note: Главный клиентский сегмент покупателей блоков.
+- key: land_investors
+  name: Земельные инвесторы/консолидаторы
+  examples:
+  - Aksis & Co (требует проверки)
+  - iЩелково (продавец)
+  motives:
+  - прирост стоимости земли
+  suitable_formats:
+  - land
+  note: Проверить актуальность.
+- key: family_offices
+  name: Семейные офисы / частные инвесторы
+  examples: []
+  motives:
+  - реальные активы
+  suitable_formats:
+  - rental_business
+  - jv
+  note: Публично раскрываются редко; в этом проходе подтверждённых записей нет. Мультисемейные офисы — скорее посредники [S35].
+- key: international
+  name: Международный капитал
+  examples: []
+  motives: []
+  suitable_formats: []
+  note: 'Не включён: по критериям промта требуется отдельная проверка санкций, структуры владения и расчётов.'

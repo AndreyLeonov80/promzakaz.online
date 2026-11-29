@@ -1,0 +1,200 @@
+meta:
+  document: Рабочий трекер контактов
+  version: '1.0'
+  prepared_on: '2026-10-21'
+  geography:
+  - Краснодарский край
+  - Московская область
+  - Российская Федерация
+  language: ru
+instructions: Заполняется вручную; не публиковать непубличные персональные данные.
+records:
+- investor_id: INV-009
+  name: Магнит (индустриальный парк «Краснодар»)
+  priority: A
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-001
+  name: PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+  priority: B
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-004
+  name: Parametr (подразделение ГК «ПИК» по коммерческой недвижимости)
+  priority: B
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-003
+  name: NK group (NK Парки)
+  priority: B
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-005
+  name: Совкомбанк
+  priority: B
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-006
+  name: Industrial City
+  priority: B
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-002
+  name: ACCENT CAPITAL
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-008
+  name: Девелопер РДС (индустриальный парк «Северные Врата»)
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-010
+  name: Wildberries / RWB (Wildberries & Russ)
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-011
+  name: Ozon
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-017
+  name: Upside Development (Upside Девелопмент)
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-013
+  name: УК «Достояние» (индустриальный парк «Достояние»)
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-012
+  name: ОТЭКО
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-007
+  name: Химки ЭКСПО
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-016
+  name: Михайловский Девелопмент
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-018
+  name: Индустриальный парк «БС М-4» (АО «Домодедовский ЗСМК» + ООО СП)
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-020
+  name: Прошянский коньячный завод
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-014
+  name: Aksis & Co
+  priority: C
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-021
+  name: DoorHan (логистический технопарк / мультитехнологический парк)
+  priority: D
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-019
+  name: Индустриальный парк «iЩелково»
+  priority: D
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''
+- investor_id: INV-015
+  name: Альянс Домодедово
+  priority: D
+  contact_channel: не найдено в открытых источниках в рамках этого прохода — проверить на официальном сайте
+  verified_on: null
+  message_sent_on: null
+  reply: null
+  next_step: null
+  notes: ''

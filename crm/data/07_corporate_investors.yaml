@@ -1,0 +1,38 @@
+meta:
+  document: Корпоративные инвесторы
+  version: '1.0'
+  prepared_on: '2026-10-21'
+  geography:
+  - Краснодарский край
+  - Московская область
+  - Российская Федерация
+  language: ru
+by_group:
+  industrial_developers:
+  - INV-001 PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+  - INV-004 Parametr (подразделение ГК «ПИК» по коммерческой недвижимости)
+  - INV-003 NK group (NK Парки)
+  - INV-006 Industrial City
+  - INV-008 Девелопер РДС (индустриальный парк «Северные Врата»)
+  - INV-017 Upside Development (Upside Девелопмент)
+  - INV-013 УК «Достояние» (индустриальный парк «Достояние»)
+  - INV-007 Химки ЭКСПО
+  - INV-016 Михайловский Девелопмент
+  - INV-014 Aksis & Co
+  - INV-015 Альянс Домодедово
+  financial:
+  - INV-005 Совкомбанк
+  - INV-002 ACCENT CAPITAL
+  retail:
+  - INV-009 Магнит (индустриальный парк «Краснодар»)
+  ecommerce_marketplaces:
+  - INV-010 Wildberries / RWB (Wildberries & Russ)
+  - INV-011 Ozon
+  production_holdings:
+  - INV-009 Магнит (индустриальный парк «Краснодар»)
+  - INV-012 ОТЭКО
+  - INV-020 Прошянский коньячный завод
+  - INV-021 DoorHan (логистический технопарк / мультитехнологический парк)
+  logistics: []
+  adjacent: []
+note: Логистические и смежные категории (генподрядчики, оборудование, автоматизация) в этом проходе не прорабатывались.

@@ -1,0 +1,266 @@
+meta:
+  document: Инвесторы по инвестиционным форматам
+  version: '1.0'
+  prepared_on: '2026-10-21'
+  geography:
+  - Краснодарский край
+  - Московская область
+  - Российская Федерация
+  language: ru
+formats:
+  land:
+  - id: INV-001
+    name: PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+    level: Потенциальное соответствие
+    score: 78
+  - id: INV-007
+    name: Химки ЭКСПО
+    level: Потенциальное соответствие
+    score: 50
+  - id: INV-014
+    name: Aksis & Co
+    level: Потенциальное соответствие
+    score: 45
+  - id: INV-019
+    name: Индустриальный парк «iЩелково»
+    level: Потенциальное соответствие
+    score: 40
+  ready_industrial:
+  - id: INV-001
+    name: PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+    level: Подтверждённый интерес
+    score: 78
+  - id: INV-002
+    name: ACCENT CAPITAL
+    level: Подтверждённый интерес
+    score: 64
+  - id: INV-008
+    name: Девелопер РДС (индустриальный парк «Северные Врата»)
+    level: Потенциальное соответствие
+    score: 63
+  build_park:
+  - id: INV-001
+    name: PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+    level: Высокая вероятность соответствия
+    score: 78
+  - id: INV-004
+    name: Parametr (подразделение ГК «ПИК» по коммерческой недвижимости)
+    level: Высокая вероятность соответствия
+    score: 70
+  - id: INV-003
+    name: NK group (NK Парки)
+    level: Высокая вероятность соответствия
+    score: 67
+  - id: INV-005
+    name: Совкомбанк
+    level: Потенциальное соответствие
+    score: 66
+  - id: INV-006
+    name: Industrial City
+    level: Высокая вероятность соответствия
+    score: 66
+  - id: INV-002
+    name: ACCENT CAPITAL
+    level: Низкая вероятность
+    score: 64
+  - id: INV-008
+    name: Девелопер РДС (индустриальный парк «Северные Врата»)
+    level: Высокая вероятность соответствия
+    score: 63
+  - id: INV-013
+    name: УК «Достояние» (индустриальный парк «Достояние»)
+    level: Потенциальное соответствие
+    score: 57
+  - id: INV-007
+    name: Химки ЭКСПО
+    level: Потенциальное соответствие
+    score: 50
+  - id: INV-016
+    name: Михайловский Девелопмент
+    level: Потенциальное соответствие
+    score: 50
+  - id: INV-014
+    name: Aksis & Co
+    level: Потенциальное соответствие
+    score: 45
+  - id: INV-015
+    name: Альянс Домодедово
+    level: Потенциальное соответствие
+    score: 38
+  industrial_box:
+  - id: INV-001
+    name: PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+    level: Высокая вероятность соответствия
+    score: 78
+  - id: INV-004
+    name: Parametr (подразделение ГК «ПИК» по коммерческой недвижимости)
+    level: Высокая вероятность соответствия
+    score: 70
+  - id: INV-003
+    name: NK group (NK Парки)
+    level: Потенциальное соответствие
+    score: 67
+  - id: INV-005
+    name: Совкомбанк
+    level: Потенциальное соответствие
+    score: 66
+  - id: INV-006
+    name: Industrial City
+    level: Высокая вероятность соответствия
+    score: 66
+  - id: INV-002
+    name: ACCENT CAPITAL
+    level: Низкая вероятность
+    score: 64
+  - id: INV-017
+    name: Upside Development (Upside Девелопмент)
+    level: Потенциальное соответствие
+    score: 59
+  - id: INV-013
+    name: УК «Достояние» (индустриальный парк «Достояние»)
+    level: Потенциальное соответствие
+    score: 57
+  - id: INV-007
+    name: Химки ЭКСПО
+    level: Потенциальное соответствие
+    score: 50
+  - id: INV-016
+    name: Михайловский Девелопмент
+    level: Потенциальное соответствие
+    score: 50
+  - id: INV-018
+    name: Индустриальный парк «БС М-4» (АО «Домодедовский ЗСМК» + ООО СП)
+    level: Потенциальное соответствие
+    score: 48
+  production_premises:
+  - id: INV-009
+    name: Магнит (индустриальный парк «Краснодар»)
+    level: Потенциальное соответствие
+    score: 80
+  - id: INV-020
+    name: Прошянский коньячный завод
+    level: Подтверждённый интерес
+    score: 47
+  reconstruction_financing: []
+  operating_production:
+  - id: INV-009
+    name: Магнит (индустриальный парк «Краснодар»)
+    level: Потенциальное соответствие
+    score: 80
+  new_production:
+  - id: INV-009
+    name: Магнит (индустриальный парк «Краснодар»)
+    level: Высокая вероятность соответствия
+    score: 80
+  - id: INV-003
+    name: NK group (NK Парки)
+    level: Потенциальное соответствие
+    score: 67
+  - id: INV-010
+    name: Wildberries / RWB (Wildberries & Russ)
+    level: Потенциальное соответствие
+    score: 60
+  - id: INV-012
+    name: ОТЭКО
+    level: Потенциальное соответствие
+    score: 55
+  jv:
+  - id: INV-009
+    name: Магнит (индустриальный парк «Краснодар»)
+    level: Потенциальное соответствие
+    score: 80
+  - id: INV-001
+    name: PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+    level: Потенциальное соответствие
+    score: 78
+  - id: INV-004
+    name: Parametr (подразделение ГК «ПИК» по коммерческой недвижимости)
+    level: Потенциальное соответствие
+    score: 70
+  - id: INV-003
+    name: NK group (NK Парки)
+    level: Потенциальное соответствие
+    score: 67
+  - id: INV-005
+    name: Совкомбанк
+    level: Потенциальное соответствие
+    score: 66
+  - id: INV-006
+    name: Industrial City
+    level: Потенциальное соответствие
+    score: 66
+  - id: INV-017
+    name: Upside Development (Upside Девелопмент)
+    level: Потенциальное соответствие
+    score: 59
+  - id: INV-013
+    name: УК «Достояние» (индустриальный парк «Достояние»)
+    level: Потенциальное соответствие
+    score: 57
+  - id: INV-012
+    name: ОТЭКО
+    level: Потенциальное соответствие
+    score: 55
+  - id: INV-018
+    name: Индустриальный парк «БС М-4» (АО «Домодедовский ЗСМК» + ООО СП)
+    level: Потенциальное соответствие
+    score: 48
+  - id: INV-021
+    name: DoorHan (логистический технопарк / мультитехнологический парк)
+    level: Потенциальное соответствие
+    score: 42
+  project_company_stake: []
+  project_finance:
+  - id: INV-005
+    name: Совкомбанк
+    level: Высокая вероятность соответствия
+    score: 66
+  equipment_finance: []
+  production_marketplaces:
+  - id: INV-009
+    name: Магнит (индустриальный парк «Краснодар»)
+    level: Низкая вероятность
+    score: 80
+  - id: INV-010
+    name: Wildberries / RWB (Wildberries & Russ)
+    level: Потенциальное соответствие
+    score: 60
+  - id: INV-011
+    name: Ozon
+    level: Потенциальное соответствие
+    score: 59
+  rental_business:
+  - id: INV-001
+    name: PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+    level: Подтверждённый интерес
+    score: 78
+  - id: INV-002
+    name: ACCENT CAPITAL
+    level: Подтверждённый интерес
+    score: 64
+  - id: INV-008
+    name: Девелопер РДС (индустриальный парк «Северные Врата»)
+    level: Потенциальное соответствие
+    score: 63
+  strategic_partnership:
+  - id: INV-009
+    name: Магнит (индустриальный парк «Краснодар»)
+    level: Высокая вероятность соответствия
+    score: 80
+  - id: INV-010
+    name: Wildberries / RWB (Wildberries & Russ)
+    level: Потенциальное соответствие
+    score: 60
+  - id: INV-011
+    name: Ozon
+    level: Потенциальное соответствие
+    score: 59
+  - id: INV-012
+    name: ОТЭКО
+    level: Потенциальное соответствие
+    score: 55
+empty_formats:
+- reconstruction_financing
+- project_company_stake
+- equipment_finance
+note: Пустые форматы означают, что в этом проходе подтверждённых или обоснованных кандидатов не выявлено.

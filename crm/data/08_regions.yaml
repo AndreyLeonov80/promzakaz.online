@@ -1,0 +1,108 @@
+meta:
+  document: Инвесторы по регионам
+  version: '1.0'
+  prepared_on: '2026-10-21'
+  geography:
+  - Краснодарский край
+  - Московская область
+  - Российская Федерация
+  language: ru
+krasnodar_krai:
+- id: INV-009
+  name: Магнит (индустриальный парк «Краснодар»)
+  score: 80
+  priority: A
+- id: INV-013
+  name: УК «Достояние» (индустриальный парк «Достояние»)
+  score: 57
+  priority: C
+- id: INV-012
+  name: ОТЭКО
+  score: 55
+  priority: C
+moscow_region:
+- id: INV-001
+  name: PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+  score: 78
+  priority: B
+- id: INV-004
+  name: Parametr (подразделение ГК «ПИК» по коммерческой недвижимости)
+  score: 70
+  priority: B
+- id: INV-005
+  name: Совкомбанк
+  score: 66
+  priority: B
+- id: INV-006
+  name: Industrial City
+  score: 66
+  priority: B
+- id: INV-002
+  name: ACCENT CAPITAL
+  score: 64
+  priority: C
+- id: INV-008
+  name: Девелопер РДС (индустриальный парк «Северные Врата»)
+  score: 63
+  priority: C
+- id: INV-010
+  name: Wildberries / RWB (Wildberries & Russ)
+  score: 60
+  priority: C
+- id: INV-011
+  name: Ozon
+  score: 59
+  priority: C
+- id: INV-017
+  name: Upside Development (Upside Девелопмент)
+  score: 59
+  priority: C
+- id: INV-007
+  name: Химки ЭКСПО
+  score: 50
+  priority: C
+- id: INV-016
+  name: Михайловский Девелопмент
+  score: 50
+  priority: C
+- id: INV-018
+  name: Индустриальный парк «БС М-4» (АО «Домодедовский ЗСМК» + ООО СП)
+  score: 48
+  priority: C
+- id: INV-020
+  name: Прошянский коньячный завод
+  score: 47
+  priority: C
+- id: INV-014
+  name: Aksis & Co
+  score: 45
+  priority: C
+- id: INV-019
+  name: Индустриальный парк «iЩелково»
+  score: 40
+  priority: D
+- id: INV-015
+  name: Альянс Домодедово
+  score: 38
+  priority: D
+other_regions:
+- id: INV-001
+  name: PNK group (ПНК Групп), в т.ч. ПНК Девелопмент и стратегия PNK rental
+  score: 78
+  priority: B
+- id: INV-010
+  name: Wildberries / RWB (Wildberries & Russ)
+  score: 60
+  priority: C
+- id: INV-011
+  name: Ozon
+  score: 59
+  priority: C
+- id: INV-021
+  name: DoorHan (логистический технопарк / мультитехнологический парк)
+  score: 42
+  priority: D
+international:
+  items: []
+  note: 'Не включено: требуется отдельная проверка санкционных ограничений, структуры владения и трансграничных расчётов.'
+gap_note: Для Краснодарского края найдено только три записи — это главный пробел для следующего прохода.

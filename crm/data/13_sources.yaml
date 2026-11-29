@@ -1,0 +1,309 @@
+meta:
+  document: Источники и приложения
+  version: '1.0'
+  prepared_on: '2026-10-21'
+  geography:
+  - Краснодарский край
+  - Московская область
+  - Российская Федерация
+  language: ru
+sources:
+- id: S01
+  title: PNK group — карточка компании (37 парков, 4 собственных завода, 5+ млн кв. м)
+  url: https://www.retail.ru/rbc/company/pnk_group/
+  publication_date: дата публикации не указана
+  reliability_note: заявление компании
+  checked_on: '2026-10-21'
+- id: S02
+  title: 'PNK group: индустриальный кластер в Домодедове (1000+ га, инвестиции 100+ млрд руб.; Д. Пилевин)'
+  url: https://www.retail.ru/rbc/pressreleases/pnk-group-pnk-group-obyavlyaet-o-sozdanii-krupneyshego-v-rossii-industrialnogo-klastera-v-domodedove/
+  publication_date: дата публикации не указана (портфель 37 парков)
+  reliability_note: пресс-релиз компании
+  checked_on: '2026-10-21'
+- id: S03
+  title: 'Ведомости: PNK Group планирует крупнейший индустриальный кластер'
+  url: https://www.vedomosti.ru/realty/articles/2021/05/26/871519-pnk-group
+  publication_date: '2021-05-26'
+  reliability_note: деловое СМИ; также упоминает проект «Альянс Домодедово» на 820 000 кв. м
+  checked_on: '2026-10-21'
+- id: S04
+  title: 'PNK group и ACCENT CAPITAL: сделка по 84 200 кв. м в PNK Парке Валищево'
+  url: https://www.retail.ru/rbc/pressreleases/pnk-group-pnk-group-i-accent-capital-zaklyuchili-sdelku-po-prodazhe-84-200-kv-m-v-pnk-parke-valishch
+  publication_date: дата публикации не указана
+  reliability_note: пресс-релиз; URL усечён в выдаче поиска — перепроверить
+  checked_on: '2026-10-21'
+- id: S05
+  title: 'РБК: PNK rental вышел на Московскую биржу (ЗПИФ «ПНК-Рентал»)'
+  url: https://realty.rbc.ru/news/60e2f82f9a7947335d1c2dd2
+  publication_date: '2021-07-08'
+  reliability_note: деловое СМИ
+  checked_on: '2026-10-21'
+- id: S06
+  title: 'AK&M: Прошянский коньячный завод приобрёл у PNK group 8+ тыс. кв. м'
+  url: https://www.akm.ru/news/proshyanskiy_konyachnyy_zavod_priobrel_u_pnk_group_bolee_8_tys_kv_m/
+  publication_date: '2020-08-25'
+  reliability_note: информагентство
+  checked_on: '2026-10-21'
+- id: S07
+  title: 'Habr Career: NK group (47 индустриальных парков, 5 собственных заводов, 1,5 млн кв. м/год)'
+  url: https://career.habr.com/companies/nkgroup
+  publication_date: дата не указана
+  reliability_note: самоописание компании на кадровой площадке — слабый источник
+  checked_on: '2026-10-21'
+- id: S08
+  title: 'РБК: Light industrial — Parametr (ПИК), земельный банк 250 га'
+  url: https://realty.rbc.ru/news/65f2b1629a7947b42dd4969e
+  publication_date: 2024-03
+  reliability_note: деловое СМИ
+  checked_on: '2026-10-21'
+- id: S09
+  title: 'РИАМО: Воробьёв на ПМЭФ обсудил с инвесторами light industrial (Совкомбанк, Industrial City)'
+  url: https://riamo.ru/news/ekonomika/vorobev-na-pmef-obsudil-s-investorami-razvitie-light-industrial-v-podmoskove/
+  publication_date: 2026-06
+  reliability_note: региональное агентство
+  checked_on: '2026-10-21'
+- id: S10
+  title: '360.ru: Воробьёв на ПМЭФ-2026 — индустриальная инфраструктура Подмосковья'
+  url: https://360.ru/tekst/mosobl/vse-chto-nuzhno-dlja-bystrogo-starta-vorobev-na-pmef-2026-o-razvitii-industrialnoj-infrastruktury-v-podmoskove/
+  publication_date: 2026-06
+  reliability_note: региональное СМИ
+  checked_on: '2026-10-21'
+- id: S11
+  title: '360.ru: ещё 3 индустриальные площадки в Подмосковье по договорам на ПМЭФ (Щёлково, Химки, Королёв)'
+  url: https://360.ru/tekst/mosobl/obedinenie-biznes-protsessov-v-odnoj-lokatsii-esche-3-industrialnyh-ploschadki-postrojat-v-podmoskove-po-dogovoram-na-pmef/
+  publication_date: 2026-06
+  reliability_note: региональное СМИ
+  checked_on: '2026-10-21'
+- id: S12
+  title: 'РИАМО: «Северные Врата» (девелопер РДС), Дмитровский округ'
+  url: https://riamo.ru/news/ekonomika/v-dmitrovskom-okruge-zavershajut-pervuju-ochered-severnyh-vrat/
+  publication_date: '2026'
+  reliability_note: региональное агентство
+  checked_on: '2026-10-21'
+- id: S13
+  title: '360.ru: пять индустриальных парков в Подмосковье к 2030 году («Михайловский Девелопмент»)'
+  url: https://360.ru/news/mosobl/srazu-pjat-industrialnyh-parkov-pojavjatsja-v-podmoskove-k-2030-godu/
+  publication_date: дата не указана
+  reliability_note: региональное СМИ
+  checked_on: '2026-10-21'
+- id: S14
+  title: 'ТАСС/Mail: пять государственных индустриальных парков МО в 2026 году'
+  url: https://finance.mail.ru/article/v-podmoskove-v-2026-godu-sozdadut-pyat-gosudarstvennyih-industrialnyih-parkov-69212398/
+  publication_date: '2026-06-09'
+  reliability_note: информагентство
+  checked_on: '2026-10-21'
+- id: S15
+  title: '360.ru: 1,5 тыс. предприятий в индустриальных парках Подмосковья, заполняемость ~90%'
+  url: https://360.ru/news/mosobl/bolee-15-tysjachi-predprijatij-vybrali-industrialnye-parki-podmoskovja/
+  publication_date: '2026'
+  reliability_note: региональное СМИ
+  checked_on: '2026-10-21'
+- id: S16
+  title: 'Ruward: индустриальный парк «Краснодар» (Магнит, 236,6 га, с 2015 г.)'
+  url: https://ruward.ru/award/2024/53754/
+  publication_date: '2024'
+  reliability_note: подрядчик проекта; факты о парке — по описанию заказчика
+  checked_on: '2026-10-21'
+- id: S17
+  title: 'Retail.ru: новый резидент в парке «Магнита» (июнь 2023)'
+  url: https://www.retail.ru/news/v-industrialnom-parke-magnita-poyavitsya-novyy-rezident-16-iyunya-2023-229727/
+  publication_date: '2023-06-16'
+  reliability_note: отраслевое СМИ
+  checked_on: '2026-10-21'
+- id: S18
+  title: 'Retail.ru: первый внешний резидент парка «Магнита» (СВ Гласс)'
+  url: https://www.retail.ru/news/v-industrialnom-parke-magnita-poyavilsya-pervyy-vneshniy-rezident-16-maya-2022-216700
+  publication_date: '2022-05-16'
+  reliability_note: отраслевое СМИ
+  checked_on: '2026-10-21'
+- id: S19
+  title: 'Российская газета: комбинат хлебопродуктов в парке «Краснодар»'
+  url: https://rg.ru/2018/12/17/reg-ufo/v-krasnodare-otkrylsia-kombinat-hleboproduktov.html
+  publication_date: '2018-12-17'
+  reliability_note: федеральное издание
+  checked_on: '2026-10-21'
+- id: S20
+  title: 'Инвестиционный портал Кубани: крупные проекты 2025 г. (в т.ч. парк «Достояние», УК «Достояние»)'
+  url: https://investkuban.ru/upload/iblock/784/effel4ot0konphhruhayfwirety335dr.docx
+  publication_date: '2025'
+  reliability_note: официальный портал региона
+  checked_on: '2026-10-21'
+- id: S21
+  title: 'Habr Career: ОТЭКО — Портово-индустриальный парк на Таманском п-ове'
+  url: https://career.habr.com/companies/oteko
+  publication_date: дата не указана
+  reliability_note: самоописание компании — слабый источник
+  checked_on: '2026-10-21'
+- id: S22
+  title: 'Коммерсантъ: логистический комплекс Wildberries в индустриальном парке «Котовск»'
+  url: https://www.kommersant.ru/doc/6098357
+  publication_date: 2022–2023
+  reliability_note: деловое СМИ
+  checked_on: '2026-10-21'
+- id: S23
+  title: 'Habr: Wildberries — РЦ в индустриальном парке «М10», Ленобласть (9 млрд руб.)'
+  url: https://habr.com/ru/news/790102
+  publication_date: '2024'
+  reliability_note: отраслевое СМИ
+  checked_on: '2026-10-21'
+- id: S24
+  title: 'Бизнес Online: производственный парк под Wildberries в Татарстане (по сообщениям источников)'
+  url: https://www.business-gazeta.ru/article/627752
+  publication_date: дата не указана
+  reliability_note: региональное СМИ; часть данных со ссылкой на анонимные источники
+  checked_on: '2026-10-21'
+- id: S25
+  title: 'Retail.ru: Wildberries ускорила строительство склада в Белоруссии'
+  url: https://www.retail.ru/news/wildberries-uskorila-stroitelstvo-sklada-v-belorussii-5-avgusta-2026-280707/
+  publication_date: '2026-08-05'
+  reliability_note: отраслевое СМИ
+  checked_on: '2026-10-21'
+- id: S26
+  title: 'Новая газета Европа: «Пункт выдачи и обороны» — риски складов маркетплейсов'
+  url: https://novayagazeta.eu/articles/2026/07/23/punkt-vydachi-i-oborony
+  publication_date: '2026-07-23'
+  reliability_note: издание в статусе иноагента в РФ; использовать как сведения о рисках, перепроверять
+  checked_on: '2026-10-21'
+- id: S27
+  title: 'Interfax: Ozon — логистический комплекс в Саратове (8 млрд руб.)'
+  url: https://interfax.com/newsroom/top-stories/92470/
+  publication_date: '2023-07-12'
+  reliability_note: информагентство
+  checked_on: '2026-10-21'
+- id: S28
+  title: 'New-Retail: РЦ Ozon в индустриальном парке «Ориентир-Запад», Истра (5,4 млрд руб.)'
+  url: https://new-retail.ru/novosti/retail/raspredelitelnyy_tsentr_ozon_postroyat_v_podmoskove_k_letu_2021_goda7843/
+  publication_date: '2021'
+  reliability_note: отраслевое СМИ
+  checked_on: '2026-10-21'
+- id: S29
+  title: 'Selsup: Ozon открыл склад в Нижнем Новгороде (2026)'
+  url: https://selsup.ru/blog/ozon-otkryl-krupnejshij-sklad-v-nizhnem-novgorode-30-mln-tovarov-i-780-tys-zakazov-v-den/
+  publication_date: '2026'
+  reliability_note: блог сервиса для селлеров
+  checked_on: '2026-10-21'
+- id: S30
+  title: 'СКБ Контур: рост числа продавцов-производителей на маркетплейсах'
+  url: https://kontur.ru/press/news/56941-vyroslo_chislo_prodavcov_proizvoditeley
+  publication_date: '2025-06-19'
+  reliability_note: исследование компании совместно с Wildberries&Russ
+  checked_on: '2026-10-21'
+- id: S31
+  title: 'РБК Компании: Upside Development вступил в Ассоциацию индустриальных парков России'
+  url: https://companies.rbc.ru/news/FfSN2Ed4OL/upside-development-stal-chlenom-assotsiatsii-industrialnyih-parkov-rossii/
+  publication_date: '2026-04-29'
+  reliability_note: РБК Компании
+  checked_on: '2026-10-21'
+- id: S32
+  title: 'Коммерсантъ: «Деньги ушли на склад» — индустриальный парк БС М-4'
+  url: https://www.kommersant.ru/doc/8727706
+  publication_date: '2026'
+  reliability_note: деловое СМИ
+  checked_on: '2026-10-21'
+- id: S33
+  title: 'БФМ: Light industrial, часть II (средний чек 2025 г. 80–100 млн руб.)'
+  url: https://www.bfm.ru/news/596263
+  publication_date: '2026-01-27'
+  reliability_note: деловое СМИ
+  checked_on: '2026-10-21'
+- id: S34
+  title: 'Коммерсантъ FM: интервью Д. Журавского (АИП России), инвестиции в промнедвижимость, коллективные инвестиции'
+  url: https://www.kommersant.ru/doc/8181136
+  publication_date: '2025'
+  reliability_note: деловое СМИ
+  checked_on: '2026-10-21'
+- id: S35
+  title: 'Право.ру: услуги семейных офисов (в т.ч. ARAVANA Multifamily Office)'
+  url: https://pravo.ru/story/240511/
+  publication_date: дата не указана
+  reliability_note: профильное издание
+  checked_on: '2026-10-21'
+- id: S36
+  title: '360.ru: индустриальный парк «iЩелково» — рост сделок с землёй'
+  url: https://360.ru/news/dengi/industrialnyj-park-ischelkovo-priumnozhil-kolichestvo-sdelok-v-5-raz/
+  publication_date: '2022'
+  reliability_note: региональное СМИ; данные устарели
+  checked_on: '2026-10-21'
+- id: S37
+  title: 'РБК: Aksis & Co — консолидация земли в дальнем поясе Подмосковья'
+  url: https://realty.rbc.ru/news/577d335c9a7947a78ce989e1
+  publication_date: дата публикации не определена
+  reliability_note: деловое СМИ; актуальность требует проверки
+  checked_on: '2026-10-21'
+- id: S38
+  title: 'Sostav: «Склад или индустриальный парк: во что выгоднее инвестировать в МО в 2026 году»'
+  url: https://www.sostav.ru/blogs/286302/83481
+  publication_date: '2026-04-15'
+  reliability_note: блог/агентство; упоминает DoorHan, «Руднево», «Нова»
+  checked_on: '2026-10-21'
+scoring_method:
+  weights:
+    format_fit: 25
+    proven_experience: 20
+    financial_capacity: 15
+    geo_fit: 10
+    strategic_benefit: 10
+    decision_maker_access: 10
+    activity_recency: 5
+    source_quality: 5
+  bands:
+    A: 80–100
+    B: 65–79
+    C: 45–64
+    D: <45
+  rule: баллы по критериям выставлены экспертно на основании публичных данных; нехватка данных ведёт к понижению оценки; оценка капитала не используется как установленный факт.
+validation_criteria:
+- существование компании
+- актуальность деятельности
+- подтверждение инвестиционной активности
+- не консультант/брокер
+- лицо, принимающее решение
+- актуальность контактов
+- дубли
+- материнские/дочерние структуры
+limits:
+- Не использовались ЕГРЮЛ/СПАРК/реестры
+- Часть источников — самоописания и кадровые площадки
+- Контакты не собирались (см. 01_titul)
+- Часть данных 2020–2022 гг.
+- Сведения о рисках маркетплейсов — из издания, требующего перепроверки
+to_clarify:
+- актуальная инвестиционная программа
+- актуальное предложение участков
+- актуальность
+- актуальность должности Д. Пилевина
+- актуальные планы расширения
+- актуальные публичные контакты
+- актуальные условия для внешних резидентов
+- актуальный статус проекта
+- готовность работать на земле партнёра
+- дата сделки
+- инвестиционная стратегия
+- канал для предложений по земле
+- контакт для предложений по сотрудничеству
+- контакты департамента по взаимодействию с регионами/производителями
+- контакты и лицо, принимающее решение
+- корректность сведений S24 (анонимные источники)
+- критерии партнёров и проектного финансирования
+- модель расчётов и готовность к долевому участию
+- подтверждение проекта и собственников
+- подтверждение цифр по независимым источникам
+- подтверждение, что характеристика «один из ведущих девелоперов» относится именно к Industrial City
+- публичные контакты
+- реальные проекты и собственники
+- регионы присутствия (в т.ч. Юг)
+- репутационные/регуляторные ограничения при работе с контрагентом
+- собственники
+- собственники УК
+- собственники и реальный опыт
+- статус парка (введён, заполняемость)
+- существование и активность компании в 2026 г.
+- текущая стратегия Parametr 2026
+- текущая стратегия и минимальный размер сделки
+- текущие планы по свободным площадям парка
+- текущий портфель и география (источники 2020–2021)
+- точное название юрлица и контакты
+- факт запуска первой очереди в сентябре 2026
+- формат сотрудничества с производителями-селлерами
+- через какое юрлицо/дочернюю структуру реализуется проект
+- юрлицо и собственники
